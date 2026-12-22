@@ -1,0 +1,14 @@
+{
+  "appId": "com.ieltsvocab.app",
+  "appName": "IELTS Vocab",
+  "webDir": "dist",
+  "server": {
+    "iosScheme": "capacitor",
+    "cleartext": true
+  },
+  "ios": {
+    "contentInset": "never",
+    "preferredContentMode": "mobile",
+    "scheme": "IELTS Vocab"
+  }
+}
